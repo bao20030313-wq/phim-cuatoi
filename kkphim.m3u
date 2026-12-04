@@ -1,4 +1,20 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 01
+https://a.kvp1202.com/20261129/JznaEREA/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 02
+https://a.kvp1202.com/20261129/WGCgAExa/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 03
+https://a.kvp1202.com/20261129/3gdb59tZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 04
+https://a.kvp1202.com/20261201/n3pmBNix/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 05
+https://a.kvp1202.com/20261201/8INShnGo/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 06
+https://a.kvp1202.com/20261204/ThzQ8cVt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 07
+https://a.kvp1202.com/20261204/ThzQ8cVt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261204/trinity-poster.webp" group-title="KKPhim 2026", Trinity - Tập Tập 01
+https://a.kvp1202.com/20261204/2LWrPPqI/3500kb/hls/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20250512-1/8fc7e83b01f3513e1a4221f1209377ac.jpg" group-title="KKPhim 2025", Siêu Cảnh Khuyển - Tập Full
 https://v7.kkphimplayer7.com/20260913/hZlsQ5vF/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260505-1/0135ac57302777ef6a9f564e6683a720.jpg" group-title="KKPhim 1943", Nữ Vệ Sĩ - Tập Tập 01
@@ -4839,16 +4855,6 @@ https://a.kvp1202.com/20261124/vNur0KBy/index.m3u8
 https://a.kvp1202.com/20261125/JTUFLOUM/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261006/chiec-nhan-tri-ky-poster.webp" group-title="KKPhim 2026", Chiếc Nhẫn Tri Kỷ - Tập Tập 17
 https://a.kvp1202.com/20261201/0eaHBGpw/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 01
-https://a.kvp1202.com/20261129/JznaEREA/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 02
-https://a.kvp1202.com/20261129/WGCgAExa/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 03
-https://a.kvp1202.com/20261129/3gdb59tZ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 04
-https://a.kvp1202.com/20261201/n3pmBNix/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 05
-https://a.kvp1202.com/20261201/8INShnGo/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-poster.webp" group-title="KKPhim 2026", Câu Chuyện Không Ai Biết - Tập Tập 01
 https://a.kvp1202.com/20261126/gg2AITko/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-poster.webp" group-title="KKPhim 2026", Câu Chuyện Không Ai Biết - Tập Tập 02
@@ -9165,21 +9171,3 @@ https://a.kvp1202.com/20260918/kG9z7OrQ/index.m3u8
 https://a.kvp1202.com/20260925/TSxg7qWK/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261128/tyson-fury-poster.webp" group-title="KKPhim 2026", Tyson Fury - Tập Full
 https://a.kvp1202.com/20261128/G9IVj93O/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 01
-https://a.kvp1202.com/20261003/gpSXfZ46/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 02
-https://a.kvp1202.com/20261009/KNiXt7XM/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 03
-https://a.kvp1202.com/20261017/a57HcvEe/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 04
-https://a.kvp1202.com/20261023/IevU2rEE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 05
-https://a.kvp1202.com/20261031/5lYZGMDM/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 06
-https://a.kvp1202.com/20261107/qNhmjqRW/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 07
-https://a.kvp1202.com/20261114/SG8MsylK/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 08
-https://a.kvp1202.com/20261121/0bZCcfH1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/huyet-quy-hon-chien-phan-2-poster.webp" group-title="KKPhim 2026", Huyết Quỷ Hỗn Chiến (Phần 2) - Tập Tập 09
-https://a.kvp1202.com/20261128/fcpiQkLM/index.m3u8
