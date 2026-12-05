@@ -1,6 +1,594 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/perfect-liars-poster-2.webp" group-title="KKPhim 2026", Những Kẻ Nói Dối Hoàn Hảo - Tập Tập 01
-https://a.kvp1202.com/20261205/pRteNiGC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 01
+https://s3.phim1280.tv/20240715/6VEHSDxf/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 02
+https://s3.phim1280.tv/20240715/Sux7K7NS/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 03
+https://s3.phim1280.tv/20240715/opoF5MYM/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 04
+https://s3.phim1280.tv/20240715/U1oZQFpi/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 05
+https://s3.phim1280.tv/20240715/qcueBYmO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 06
+https://s3.phim1280.tv/20240715/7W7vEiUP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 07
+https://s3.phim1280.tv/20240715/jI7R1HsP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 08
+https://s3.phim1280.tv/20240715/0Nr1UafX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 09
+https://s3.phim1280.tv/20240715/GCkOad03/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 10
+https://s3.phim1280.tv/20240715/ZsOHHEJp/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 11
+https://s3.phim1280.tv/20240715/2zxVDpmU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 12
+https://s3.phim1280.tv/20240715/p0YIVY1u/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 13
+https://s3.phim1280.tv/20240715/ifhbgyo1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 14
+https://s3.phim1280.tv/20240715/lSMnJWUW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 15
+https://s3.phim1280.tv/20240715/rtsSH1De/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 16
+https://s3.phim1280.tv/20240715/CP5dNr3m/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 17
+https://s3.phim1280.tv/20240715/MWpt4Wa6/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 18
+https://s3.phim1280.tv/20240715/05YunxCB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 19
+https://s3.phim1280.tv/20240715/AFaPaTQ5/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 20
+https://s3.phim1280.tv/20240715/J1nDK7pP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 21
+https://s3.phim1280.tv/20240715/uWp2V3Wt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 22
+https://s3.phim1280.tv/20240715/5mKVGing/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 23
+https://s3.phim1280.tv/20240715/YFVTq6sP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 24
+https://s3.phim1280.tv/20240715/JRoQNTjt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 25
+https://s3.phim1280.tv/20240715/mci8lozA/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 26
+https://s3.phim1280.tv/20240715/XnufWLyz/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 27
+https://s3.phim1280.tv/20240715/SOsO7TdY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 28
+https://s3.phim1280.tv/20240715/nqahRQfV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 29
+https://s3.phim1280.tv/20240715/n6syOYmI/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 30
+https://s3.phim1280.tv/20240715/AmGziMEz/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 31
+https://s3.phim1280.tv/20240715/X9vPjzDK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 32
+https://s3.phim1280.tv/20240715/kXjmvRrT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 33
+https://s3.phim1280.tv/20240715/FshEFum7/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 34
+https://s3.phim1280.tv/20240715/5cu57IRn/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 35
+https://s3.phim1280.tv/20240715/W35RfHL0/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 36
+https://s3.phim1280.tv/20240715/3m0WPTFm/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 37
+https://s3.phim1280.tv/20240715/kw5QIvvj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 38
+https://s3.phim1280.tv/20240715/7W2krs7U/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 39
+https://s3.phim1280.tv/20240715/QChP9Oas/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 40
+https://s3.phim1280.tv/20240715/crYiH5G1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 41
+https://s3.phim1280.tv/20240715/eQlyogbS/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 42
+https://s3.phim1280.tv/20240715/hIzPyYi1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 43
+https://s3.phim1280.tv/20240715/bErnit5n/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 44
+https://s3.phim1280.tv/20240715/bsDbvtiq/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 45
+https://s3.phim1280.tv/20240715/a9tYcvAO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 46
+https://s3.phim1280.tv/20240715/S1HJOzA2/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 47
+https://s3.phim1280.tv/20240715/et8zM7b3/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 48
+https://s3.phim1280.tv/20240715/rwABJu3a/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 49
+https://s3.phim1280.tv/20240715/CBYfGzik/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 50
+https://s3.phim1280.tv/20240715/8jl7QaOh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 51
+https://s3.phim1280.tv/20240715/EnAOJE7k/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 52
+https://s3.phim1280.tv/20240715/LfLb26hP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 53
+https://s3.phim1280.tv/20240715/XD0hJqN8/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 54
+https://s3.phim1280.tv/20240715/7buUohpZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 55
+https://s3.phim1280.tv/20240715/BUUVZRZC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 56
+https://s3.phim1280.tv/20240715/i1lGU0l6/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 57
+https://s3.phim1280.tv/20240715/jzkN9Hz9/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 58
+https://s3.phim1280.tv/20240715/AHZqjMJn/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 59
+https://s3.phim1280.tv/20240715/vv6XpQw3/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 60
+https://s3.phim1280.tv/20240715/EsMkYKtz/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 61
+https://s3.phim1280.tv/20240715/a4oyT3Ph/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 62
+https://s3.phim1280.tv/20240715/H1v55CaY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 63
+https://s3.phim1280.tv/20240715/xXZARffi/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 64
+https://s3.phim1280.tv/20240715/QTb2T1B4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 65
+https://s3.phim1280.tv/20240715/n6e66qKT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 66
+https://s3.phim1280.tv/20240715/J1GM3LiE/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 67
+https://s3.phim1280.tv/20240715/9gFVe6Y0/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 68
+https://s3.phim1280.tv/20240715/ihokpSQq/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 69
+https://s3.phim1280.tv/20240715/YOwNljB2/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 70
+https://s3.phim1280.tv/20240715/1lKX8z2H/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 71
+https://s3.phim1280.tv/20240715/4KokuOa1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 72
+https://s3.phim1280.tv/20240715/Rvq4Vulh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 73
+https://s3.phim1280.tv/20240715/7KUKXvyv/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 74
+https://s3.phim1280.tv/20240715/u07Y1PAe/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 75
+https://s3.phim1280.tv/20240715/HoPZBEys/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 76
+https://s3.phim1280.tv/20240715/IrbEdsss/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 77
+https://s3.phim1280.tv/20240715/aN6Oy89U/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 78
+https://s3.phim1280.tv/20240715/fqikcFlX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 79
+https://s3.phim1280.tv/20240715/sWFhjnCM/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 80
+https://s3.phim1280.tv/20240715/QEo7KkLL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 81
+https://s3.phim1280.tv/20240715/ddAWPCjC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 82
+https://s3.phim1280.tv/20240715/HXFcAurY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 83
+https://s3.phim1280.tv/20240715/EvJiHpMA/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 84
+https://s3.phim1280.tv/20240715/CEeKpsvN/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 85
+https://s3.phim1280.tv/20240715/o3pqBJtd/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 86
+https://s3.phim1280.tv/20240715/Lu2KUStS/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 87
+https://s3.phim1280.tv/20240715/ZwwmOBM3/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 88
+https://s3.phim1280.tv/20240715/gtB67RFK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 89
+https://s3.phim1280.tv/20240715/3eQCRb2j/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 90
+https://s3.phim1280.tv/20240715/DYP5996j/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 91
+https://s3.phim1280.tv/20240715/sKM93ND4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 92
+https://s3.phim1280.tv/20240715/hhONGUVm/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 93
+https://s3.phim1280.tv/20240715/Z2fyrfeT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 94
+https://s3.phim1280.tv/20240715/yq5XcuKO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 95
+https://s3.phim1280.tv/20240715/Y1WrxXbb/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 96
+https://s3.phim1280.tv/20240715/u77JNw3j/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 97
+https://s3.phim1280.tv/20240715/3f5Piahh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 98
+https://s3.phim1280.tv/20240715/VOVu6ThX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 99
+https://s3.phim1280.tv/20240715/2r9y9Xd8/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 100
+https://s3.phim1280.tv/20240715/r4Jc6KCT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 101
+https://s3.phim1280.tv/20240715/xPJuw7LQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 102
+https://s3.phim1280.tv/20240715/yIWouVzh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 103
+https://s3.phim1280.tv/20240715/RyAmkxkz/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 104
+https://s3.phim1280.tv/20240715/b71df2sM/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 105
+https://s3.phim1280.tv/20240715/aecXXcvI/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 106
+https://s3.phim1280.tv/20240715/tGSr8VPF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 107
+https://s3.phim1280.tv/20240715/1DJGt7VB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 108
+https://s3.phim1280.tv/20240715/xabXrBjY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 109
+https://s3.phim1280.tv/20240715/7qavvTmF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 110
+https://s3.phim1280.tv/20240715/5GAgJwER/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 111
+https://s3.phim1280.tv/20240722/kmfIngTm/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 112
+https://s3.phim1280.tv/20240730/B2qn9fy8/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 113
+https://s3.phim1280.tv/20240806/ATL72jKb/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 114
+https://s3.phim1280.tv/20240812/L1nPSsl8/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 115
+https://s3.phim1280.tv/20240819/cAfiQDbT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 116
+https://s3.phim1280.tv/20240826/mzk6qliL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 117
+https://s4.phim1280.tv/20240902/TRj0AXgM/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 118
+https://s4.phim1280.tv/20240909/TpvwCXvx/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 119
+https://s4.phim1280.tv/20240916/jqKGXye9/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 120
+https://s5.phim1280.tv/20240924/1WsKoHOU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 121
+https://s5.phim1280.tv/20240930/aUmQM2Rq/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 122
+https://s5.phim1280.tv/20241008/zKTXNdxr/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 123
+https://s4.phim1280.tv/20241014/PvkugeHm/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 124
+https://s4.phim1280.tv/20241022/ekqordFV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 125
+https://s5.phim1280.tv/20250120/Gi35d4tH/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 126
+https://s5.phim1280.tv/20250120/Dhk8GsiK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 127
+https://s4.phim1280.tv/20250129/Ll7lZ3lJ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 128
+https://s4.phim1280.tv/20250203/40MWRlQf/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 129
+https://s4.phim1280.tv/20250210/5F8O16Uc/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 130
+https://s4.phim1280.tv/20250217/F7YbO2aw/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 131
+https://s5.phim1280.tv/20250225/NaOiFUd2/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 132
+https://s4.phim1280.tv/20250303/weFyDUxT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 133
+https://s4.phim1280.tv/20250317/yUf8Lmak/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 134
+https://s4.phim1280.tv/20250317/05z7tNIU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 135
+https://s5.phim1280.tv/20250324/u2nCp7Zh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 136
+https://s5.phim1280.tv/20250329/4rC8iJll/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 137
+https://s5.phim1280.tv/20250405/XiTh8xMe/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 138
+https://s5.phim1280.tv/20250412/3mHASOOY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 139
+https://s4.phim1280.tv/20250419/D71v4Ekj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 140
+https://s4.phim1280.tv/20250426/kn1bn0ap/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 141
+https://s5.phim1280.tv/20250503/4bfGUdkB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 142
+https://s5.phim1280.tv/20250510/Qe13YFkT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 143
+https://s5.phim1280.tv/20250518/u71ClcPe/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 144
+https://s6.kkphimplayer6.com/20250524/pVFhbhgt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 145
+https://s6.kkphimplayer6.com/20250531/bw0x8uVj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 146
+https://s6.kkphimplayer6.com/20250607/tvVTMbwP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 147
+https://s6.kkphimplayer6.com/20250614/v6jb9xMd/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 148
+https://s6.kkphimplayer6.com/20250621/qkkEDIa2/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 149
+https://s6.kkphimplayer6.com/20250628/bfmQP6T7/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 150
+https://s6.kkphimplayer6.com/20250705/Zdb1yLkJ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 151
+https://s6.kkphimplayer6.com/20250712/ip1GU7hZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 152
+https://s6.kkphimplayer6.com/20250719/TNfJhoL4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 153
+https://s6.kkphimplayer6.com/20250726/wpQnjOVB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 154
+https://s6.kkphimplayer6.com/20250802/Oellol60/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 155
+https://s6.kkphimplayer6.com/20250809/U5sZl3AZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 156
+https://s6.kkphimplayer6.com/20250816/WiTUACsD/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 157
+https://s6.kkphimplayer6.com/20250823/goNvJIfK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 158
+https://s6.kkphimplayer6.com/20250830/u44BH2wu/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 159
+https://s6.kkphimplayer6.com/20250906/9qO4QIyL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 160
+https://s6.kkphimplayer6.com/20250913/nXcUg3w7/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 161
+https://s6.kkphimplayer6.com/20250920/9nd9jXNt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 162
+https://s6.kkphimplayer6.com/20250927/pdiV0xhx/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 163
+https://s6.kkphimplayer6.com/20251004/ls3hZWex/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 164
+https://s6.kkphimplayer6.com/20251011/uO5Bh1nB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 165
+https://s6.kkphimplayer6.com/20251018/odvlfwpv/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 166
+https://s6.kkphimplayer6.com/20251025/iwxg0jBX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 167
+https://s6.kkphimplayer6.com/20251101/aZnlbxlA/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 168
+https://s6.kkphimplayer6.com/20251108/P3eyHAea/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 169
+https://s6.kkphimplayer6.com/20251115/OQMkLpG7/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 170
+https://s6.kkphimplayer6.com/20251129/BNHteXLO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 171
+https://s6.kkphimplayer6.com/20251129/gSK2IxJj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 172
+https://s6.kkphimplayer6.com/20251206/1cWFAr5N/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 173
+https://s6.kkphimplayer6.com/20251213/7iJGfHSE/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 174
+https://s6.kkphimplayer6.com/20251220/BbcN1bN5/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 175
+https://s6.kkphimplayer6.com/20251227/TGYQryNB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 176
+https://s6.kkphimplayer6.com/20260103/G6ofZo0R/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 177
+https://v7.kkphimplayer7.com/20260615/EsfyG7Po/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 178
+https://v7.kkphimplayer7.com/20260615/hRR75kgF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 179
+https://v7.kkphimplayer7.com/20260627/kqz7Yc55/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 180
+https://v7.kkphimplayer7.com/20260627/vI6badZF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 181
+https://v7.kkphimplayer7.com/20260704/u8rEUo0a/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 182
+https://v7.kkphimplayer7.com/20260715/LEd9Ai2B/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 183
+https://v7.kkphimplayer7.com/20260718/l8AEbgXP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 184
+https://v7.kkphimplayer7.com/20260725/ZE0H6ACU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 185
+https://v7.kkphimplayer7.com/20260808/kMBXuQ9q/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 186
+https://v7.kkphimplayer7.com/20260808/nCjHtT7W/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 187
+https://v7.kkphimplayer7.com/20260822/itrY0h0J/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 188
+https://v7.kkphimplayer7.com/20260822/AmAz0fuX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 189
+https://v7.kkphimplayer7.com/20260829/mgMep724/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 190
+https://v7.kkphimplayer7.com/20260905/j4uBd5Cr/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 191
+https://v7.kkphimplayer7.com/20260912/41hSDo35/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 192
+https://a.kvp1202.com/20260926/JW5jI3pW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 193
+https://a.kvp1202.com/20260926/xaI7VXTr/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 194
+https://a.kvp1202.com/20261003/DitEXNP1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 195
+https://a.kvp1202.com/20261010/UaaGUN6V/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 196
+https://a.kvp1202.com/20261017/7eN7Z7dD/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 197
+https://a.kvp1202.com/20261025/B8eQDjXy/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 198
+https://a.kvp1202.com/20261031/B908LWhY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 199
+https://a.kvp1202.com/20261107/VfnS84aw/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 200
+https://a.kvp1202.com/20261114/hihWaskF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 201
+https://a.kvp1202.com/20261121/gArIr0LO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 202
+https://a.kvp1202.com/20261128/gM6RS9I8/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 204
+https://a.kvp1202.com/20261205/tePvSPAC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 205
+https://a.kvp1202.com/20261205/MDDSTFsy/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 207
+https://a.kvp1202.com/20261205/cgW8VDrU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 208
+https://a.kvp1202.com/20261205/KeGJIlZ4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 210
+https://a.kvp1202.com/20261205/GqslGaWs/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 211
+https://a.kvp1202.com/20261205/ASisEbfm/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 213
+https://a.kvp1202.com/20261205/TAVo3h0C/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240715-1/ed827a6e5d8f7c41aa0728403665cd87.jpg" group-title="KKPhim 2020", Phàm Nhân Tu Tiên - Tập Tập 214
+https://a.kvp1202.com/20261205/Pd9gGe5R/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 01
+https://s4.phim1280.tv/20240915/CVbRMTt4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 02
+https://s4.phim1280.tv/20240915/JBzUEQsj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 03
+https://s4.phim1280.tv/20240915/v40kFdke/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 04
+https://s4.phim1280.tv/20240915/OOcZX5QK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 05
+https://s4.phim1280.tv/20240915/jRpUrgGh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 06
+https://s4.phim1280.tv/20240919/qY3iKqgv/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 07
+https://s4.phim1280.tv/20240919/ISIEzvII/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 08
+https://s4.phim1280.tv/20240919/XBUiCdv8/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 09
+https://s4.phim1280.tv/20240919/XWAo5wF1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 10
+https://s4.phim1280.tv/20240919/lE63Sdrd/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 11
+https://s4.phim1280.tv/20240919/aaL7C4Mj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 12
+https://s4.phim1280.tv/20240919/HRv1HULO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 13
+https://s4.phim1280.tv/20240919/SVQp8VEI/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 14
+https://s5.phim1280.tv/20240925/vhUKldGy/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 15
+https://s5.phim1280.tv/20240925/NJH7U5sd/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 16
+https://s5.phim1280.tv/20240925/4iXe45pU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 17
+https://s5.phim1280.tv/20240925/Md2n7g5l/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 18
+https://s5.phim1280.tv/20240925/QzFmjxxt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 19
+https://s5.phim1280.tv/20240925/AeolZHFt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 20
+https://s5.phim1280.tv/20240925/K8ALre4S/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 21
+https://s5.phim1280.tv/20240925/qlqSUj0S/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 22
+https://s5.phim1280.tv/20240925/o88D6FWV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 23
+https://s5.phim1280.tv/20240929/wTezlJye/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 24
+https://s5.phim1280.tv/20240929/OFTZWggC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 25
+https://s5.phim1280.tv/20240929/LsOCwnyi/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 26
+https://s5.phim1280.tv/20240929/3zhGGdT6/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 27
+https://s5.phim1280.tv/20240929/uGkKDk0L/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 28
+https://s5.phim1280.tv/20240929/yjm6RsRG/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 29
+https://s5.phim1280.tv/20240930/8fI1nR9T/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 30
+https://s5.phim1280.tv/20240930/TrGIHQR4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 31
+https://s5.phim1280.tv/20241001/oXTLHUt7/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 32
+https://s5.phim1280.tv/20241001/l3eY5k08/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 33
+https://s5.phim1280.tv/20241002/WKAyluif/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 34
+https://s5.phim1280.tv/20241004/9kKA3Fex/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 35
+https://s5.phim1280.tv/20241004/zGD2dMEY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 36
+https://s5.phim1280.tv/20241005/gGEZvECR/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 37
+https://s5.phim1280.tv/20241008/RnnvWows/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 38
+https://s5.phim1280.tv/20241008/XXRGqgk6/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 39
+https://s5.phim1280.tv/20241008/AOFDty06/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 40
+https://s4.phim1280.tv/20241008/8KwKURi1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 41
+https://a.kvp1202.com/20261205/nzNukCtx/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 42
+https://a.kvp1202.com/20261205/LXjas2vV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 43
+https://a.kvp1202.com/20261205/AYcXnfxG/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 44
+https://a.kvp1202.com/20261205/Tu9W2UcH/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 45
+https://a.kvp1202.com/20261205/stRcQ416/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 46
+https://a.kvp1202.com/20261205/xQr73f8k/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 47
+https://a.kvp1202.com/20261205/TAqowqaN/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 48
+https://a.kvp1202.com/20261205/ho1ColQ1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 49
+https://a.kvp1202.com/20261205/L3z9AR0T/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 50
+https://a.kvp1202.com/20261205/9Tna2Xig/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 51
+https://a.kvp1202.com/20261205/TyeQYHfr/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 52
+https://a.kvp1202.com/20261205/xPEWPvpT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 01
+https://s5.phim1280.tv/20241206/wkko0bCg/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 02
+https://s5.phim1280.tv/20241206/tQgWvYcc/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 03
+https://s5.phim1280.tv/20241206/CIagPos6/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 04
+https://s5.phim1280.tv/20241206/xUlPeAyW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 05
+https://s5.phim1280.tv/20241206/yKwX9O65/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 06
+https://s5.phim1280.tv/20241206/tRJwddQw/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 07
+https://s5.phim1280.tv/20241206/b0f0BNwa/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 08
+https://s5.phim1280.tv/20241206/Vkv9cb0W/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 09
+https://s5.phim1280.tv/20241206/pn8ioIZO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 10
+https://s5.phim1280.tv/20241206/kUGDOpbL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 11
+https://s5.phim1280.tv/20241206/qjM9je8v/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 12
+https://s5.phim1280.tv/20241206/zA3Z5R1M/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 13
+https://a.kvp1202.com/20261205/BbfbLydO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 14
+https://a.kvp1202.com/20261205/7DtsdAdb/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 16
+https://a.kvp1202.com/20261205/8I6DQHhD/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 17
+https://a.kvp1202.com/20261205/20cJWMOB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 19
+https://a.kvp1202.com/20261205/jivr1EoB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 20
+https://a.kvp1202.com/20261205/Bl4daTgC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 22
+https://a.kvp1202.com/20261205/HnArTULi/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 23
+https://a.kvp1202.com/20261205/1HMK33JU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 25
+https://a.kvp1202.com/20261205/3VjoXukG/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg" group-title="KKPhim 2020", Mặt Trái Của Mất Tích - Tập Tập 26
+https://a.kvp1202.com/20261205/MMQR616K/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/wicker-poster-2.webp" group-title="KKPhim 2026", Chồng Mây Tre - Tập Tập 01
+https://a.kvp1202.com/20261205/Z4EGNX24/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 01
+https://v7.kkphimplayer7.com/20260712/vDvC6kWO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 02
+https://v7.kkphimplayer7.com/20260712/GKb6gvVK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 03
+https://v7.kkphimplayer7.com/20260714/zBbNzbL5/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 04
+https://v7.kkphimplayer7.com/20260714/kTupNfXL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 05
+https://a.kvp1202.com/20261205/TC76tThH/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 06
+https://a.kvp1202.com/20261205/b0OWweic/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 07
+https://a.kvp1202.com/20261205/o5zwj6ql/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 08
+https://a.kvp1202.com/20261205/GWNo47lg/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 09
+https://a.kvp1202.com/20261205/PVL1Gfe5/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/way-of-the-warrior-kid-poster-2.webp" group-title="KKPhim 2026", Con Đường Trở Thành Chiến Binh Nhí - Way of the Warrior Kid - Tập Tập 01
+https://a.kvp1202.com/20261205/6933EiqY/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 01
 https://s3.phim1280.tv/20240413/aV642Td0/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 02
@@ -63,14 +651,40 @@ https://a.kvp1202.com/20261205/NCKPy2Q9/index.m3u8
 https://a.kvp1202.com/20261205/nFAef7Dt/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 31
 https://a.kvp1202.com/20261205/8G42XQV0/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 32
+https://a.kvp1202.com/20261205/2bvbww9b/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 33
 https://a.kvp1202.com/20261205/wHsgVhrW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 34
+https://a.kvp1202.com/20261205/n3FtFLQs/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 35
+https://a.kvp1202.com/20261205/n4cMTHWc/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 36
+https://a.kvp1202.com/20261205/Hypgyw3Y/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 37
+https://a.kvp1202.com/20261205/24pj1PjS/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 38
+https://a.kvp1202.com/20261205/cZRa4PYX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 39
+https://a.kvp1202.com/20261205/kgmpYoRs/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 40
+https://a.kvp1202.com/20261205/a2wYo8Nq/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 41
+https://a.kvp1202.com/20261205/mzz20E0d/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp" group-title="KKPhim 2022", Kung Fu Panda: Hiệp Sĩ Rồng - Tập Tập 42
+https://a.kvp1202.com/20261205/X6Ml9IxI/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/new-group-poster-2.webp" group-title="KKPhim 2026", NEW GROUP - Tập Tập 01
+https://a.kvp1202.com/20261205/Li8Shljm/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/the-last-temptation-of-becky-poster-2.webp" group-title="KKPhim 2026", Cám dỗ cuối cùng của Becky - Tập Tập 01
+https://a.kvp1202.com/20261205/vNCoWjl1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/truong-giang-yeu-co-poster-3.webp" group-title="KKPhim 2022", Trường Giang Yêu Cơ - Tập Tập 01
+https://a.kvp1202.com/20261205/Igc9MfnB/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 01
 https://a.kvp1202.com/20261205/Kil1GNwT/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 02
 https://a.kvp1202.com/20261205/jO7b4nvs/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 03
-https://a.kvp1202.com/20261129/3gdb59tZ/index.m3u8
+https://a.kvp1202.com/20261205/bbuE1YWu/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 04
 https://a.kvp1202.com/20261201/n3pmBNix/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 05
@@ -79,6 +693,8 @@ https://a.kvp1202.com/20261201/8INShnGo/index.m3u8
 https://a.kvp1202.com/20261205/fj9YaAp5/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 07
 https://a.kvp1202.com/20261205/0ZfFYc4o/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/perfect-liars-poster-2.webp" group-title="KKPhim 2026", Những Kẻ Nói Dối Hoàn Hảo - Tập Tập 01
+https://a.kvp1202.com/20261205/pRteNiGC/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/friz-i-wersow-w-drodze-poster-2.webp" group-title="KKPhim 2026", Friz i Wersow. W drodze - Tập Tập 01
 https://a.kvp1202.com/20261205/WaYOR7HS/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/friz-i-wersow-w-drodze-poster-2.webp" group-title="KKPhim 2026", Friz i Wersow. W drodze - Tập Tập 02
@@ -179,24 +795,6 @@ https://a.kvp1202.com/20261205/ATYqe5Aj/index.m3u8
 https://a.kvp1202.com/20261205/j7UYNcZC/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/clayface-poster-2.webp" group-title="KKPhim 2026", Clayface - Tập Tập 01
 https://a.kvp1202.com/20261205/IaOatFRE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 01
-https://v7.kkphimplayer7.com/20260712/vDvC6kWO/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 02
-https://v7.kkphimplayer7.com/20260712/GKb6gvVK/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 03
-https://v7.kkphimplayer7.com/20260714/zBbNzbL5/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 04
-https://v7.kkphimplayer7.com/20260714/kTupNfXL/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 05
-https://a.kvp1202.com/20261205/TC76tThH/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 06
-https://a.kvp1202.com/20261205/b0OWweic/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 07
-https://a.kvp1202.com/20261205/ztx3JJgb/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 08
-https://a.kvp1202.com/20261205/Y8r3JuuV/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp" group-title="KKPhim 2026", Bóng Ma Báo Thù - Tập Tập 09
-https://a.kvp1202.com/20261205/rcSh1IG6/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/practical-magic-2-poster-2.webp" group-title="KKPhim 2026", Bùa Yêu: Bí Mật Gia Tộc - Tập Tập 01
 https://a.kvp1202.com/20261205/4Q1e8fGP/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/my-crazy-feminist-girlfriend-poster-2.webp" group-title="KKPhim 2026", Bạn Gái Cuồng Nữ Quyền Của Tôi - Tập Tập 01
@@ -291,86 +889,6 @@ https://s3.phim1280.tv/20240520/7HqadOWM/index.m3u8
 https://s3.phim1280.tv/20240520/9FFiWgXS/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/quan-huu-van-poster-3.webp" group-title="KKPhim 2022", Quân Hữu Vân - Tập Tập 24
 https://s3.phim1280.tv/20240520/kQcVPcOR/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 01
-https://s4.phim1280.tv/20240915/CVbRMTt4/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 02
-https://s4.phim1280.tv/20240915/JBzUEQsj/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 03
-https://s4.phim1280.tv/20240915/v40kFdke/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 04
-https://s4.phim1280.tv/20240915/OOcZX5QK/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 05
-https://s4.phim1280.tv/20240915/jRpUrgGh/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 06
-https://s4.phim1280.tv/20240919/qY3iKqgv/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 07
-https://s4.phim1280.tv/20240919/ISIEzvII/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 08
-https://s4.phim1280.tv/20240919/XBUiCdv8/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 09
-https://s4.phim1280.tv/20240919/XWAo5wF1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 10
-https://s4.phim1280.tv/20240919/lE63Sdrd/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 11
-https://s4.phim1280.tv/20240919/aaL7C4Mj/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 12
-https://s4.phim1280.tv/20240919/HRv1HULO/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 13
-https://s4.phim1280.tv/20240919/SVQp8VEI/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 14
-https://s5.phim1280.tv/20240925/vhUKldGy/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 15
-https://s5.phim1280.tv/20240925/NJH7U5sd/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 16
-https://s5.phim1280.tv/20240925/4iXe45pU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 17
-https://s5.phim1280.tv/20240925/Md2n7g5l/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 18
-https://s5.phim1280.tv/20240925/QzFmjxxt/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 19
-https://s5.phim1280.tv/20240925/AeolZHFt/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 20
-https://s5.phim1280.tv/20240925/K8ALre4S/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 21
-https://s5.phim1280.tv/20240925/qlqSUj0S/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 22
-https://s5.phim1280.tv/20240925/o88D6FWV/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 23
-https://s5.phim1280.tv/20240929/wTezlJye/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 24
-https://s5.phim1280.tv/20240929/OFTZWggC/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 25
-https://s5.phim1280.tv/20240929/LsOCwnyi/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 26
-https://s5.phim1280.tv/20240929/3zhGGdT6/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 27
-https://s5.phim1280.tv/20240929/uGkKDk0L/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 28
-https://s5.phim1280.tv/20240929/yjm6RsRG/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 29
-https://s5.phim1280.tv/20240930/8fI1nR9T/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 30
-https://s5.phim1280.tv/20240930/TrGIHQR4/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 31
-https://s5.phim1280.tv/20241001/oXTLHUt7/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 32
-https://s5.phim1280.tv/20241001/l3eY5k08/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 33
-https://s5.phim1280.tv/20241002/WKAyluif/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 34
-https://s5.phim1280.tv/20241004/9kKA3Fex/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 35
-https://s5.phim1280.tv/20241004/zGD2dMEY/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 36
-https://s5.phim1280.tv/20241005/gGEZvECR/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 37
-https://s5.phim1280.tv/20241008/RnnvWows/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 38
-https://s5.phim1280.tv/20241008/XXRGqgk6/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 39
-https://s5.phim1280.tv/20241008/AOFDty06/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/luu-thuy-dieu-dieu-poster-3.webp" group-title="KKPhim 2024", Lưu Thủy Điều Điều - Tập Tập 40
-https://s4.phim1280.tv/20241008/8KwKURi1/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/chuyen-duoi-nui-su-tu-poster-3.webp" group-title="KKPhim 2022", Câu Chuyện Dưới Núi Sư Tử - Tập Tập 01
 https://a.kvp1202.com/20261205/9MZGnTHl/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261205/chuyen-duoi-nui-su-tu-poster-3.webp" group-title="KKPhim 2022", Câu Chuyện Dưới Núi Sư Tử - Tập Tập 02
@@ -6853,109 +7371,3 @@ https://v7.kkphimplayer7.com/20260830/qXtfQNRI/index.m3u8
 https://v7.kkphimplayer7.com/20260830/Dk2gqy52/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260831/danny-go-phan-2-poster.webp" group-title="KKPhim 2026", Danny Go! (Phần 2) - Tập Tập 06
 https://v7.kkphimplayer7.com/20260830/vGlTZBqe/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp" group-title="KKPhim 2019", Danny Go! (Phần 1) - Tập Tập 01
-https://s6.kkphimplayer6.com/20260406/WOwE71xF/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp" group-title="KKPhim 2019", Danny Go! (Phần 1) - Tập Tập 02
-https://s6.kkphimplayer6.com/20260406/6g2gDTZ8/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp" group-title="KKPhim 2019", Danny Go! (Phần 1) - Tập Tập 03
-https://s6.kkphimplayer6.com/20260406/G5mKoxhD/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp" group-title="KKPhim 2019", Danny Go! (Phần 1) - Tập Tập 04
-https://s6.kkphimplayer6.com/20260406/IaEfNniQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp" group-title="KKPhim 2019", Danny Go! (Phần 1) - Tập Tập 05
-https://s6.kkphimplayer6.com/20260406/MkLGtpBs/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 01
-https://a.kvp1202.com/20261010/6Yn8WTS7/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 02
-https://a.kvp1202.com/20261010/jyAm4jHn/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 03
-https://a.kvp1202.com/20261018/zz3rsH9X/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 04
-https://a.kvp1202.com/20261024/vOkqtYCy/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 05
-https://a.kvp1202.com/20261104/pE6CYStZ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 06
-https://a.kvp1202.com/20261116/qyUraNeg/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 07
-https://a.kvp1202.com/20261122/6MJI3TCF/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261011/toi-dang-tim-kiem-thay-ma-poster.webp" group-title="KKPhim 2026", Tôi Đang Tìm Kiếm Thây Ma - Tập Tập 08
-https://a.kvp1202.com/20261129/p0M3plOE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 01
-https://v7.kkphimplayer7.com/20260422/bAD7EATx/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 02
-https://v7.kkphimplayer7.com/20260617/Tz0o4MRV/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 03
-https://v7.kkphimplayer7.com/20260512/QkWHhlFL/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 04
-https://v7.kkphimplayer7.com/20260512/aE9ERAw6/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 05
-https://v7.kkphimplayer7.com/20260512/yRSKVW2M/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 06
-https://v7.kkphimplayer7.com/20260606/TetuOuX1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 07
-https://v7.kkphimplayer7.com/20260606/8KRlR4xW/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 08
-https://v7.kkphimplayer7.com/20260606/qVPyMfzY/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 09
-https://v7.kkphimplayer7.com/20260612/qKZwoAbB/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 10
-https://v7.kkphimplayer7.com/20260615/UEzKFIp8/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 11
-https://v7.kkphimplayer7.com/20260706/xyb6Ff7s/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 12
-https://v7.kkphimplayer7.com/20260706/yZlh9Xl8/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 13
-https://a.kvp1202.com/20261022/TXRK0SbW/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 14
-https://a.kvp1202.com/20261022/CfZ5a5Ey/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 15
-https://a.kvp1202.com/20261030/kzguD94n/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 16
-https://a.kvp1202.com/20261102/q2kocn6G/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 17
-https://a.kvp1202.com/20261112/0DiXdwD5/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260422-1/c7c0e1cff16430f29e26beda0a793b9e.jpg" group-title="KKPhim 2026", Nhiệm Vụ: Gia Đình Yozakura (Phần 2) (Yozakura-san Chi no Daisakusen) - Tập Tập 18
-https://a.kvp1202.com/20261129/ocfMZol1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp" group-title="KKPhim 2026", Vỗ Về Trái Tim - Tập Tập 01
-https://a.kvp1202.com/20261108/G6wRnf0n/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp" group-title="KKPhim 2026", Vỗ Về Trái Tim - Tập Tập 02
-https://a.kvp1202.com/20261115/4P7CNNmJ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp" group-title="KKPhim 2026", Vỗ Về Trái Tim - Tập Tập 03
-https://a.kvp1202.com/20261122/ZJTRlMq3/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp" group-title="KKPhim 2026", Vỗ Về Trái Tim - Tập Tập 04
-https://a.kvp1202.com/20261129/1sFqXOum/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 01
-https://a.kvp1202.com/20261003/OmLe6YBp/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 02
-https://a.kvp1202.com/20261010/GNhKX1aE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 03
-https://a.kvp1202.com/20261018/jAErj1oB/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 04
-https://a.kvp1202.com/20261024/YDrnt6lS/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 05
-https://a.kvp1202.com/20261102/R2uoe8Xj/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 06
-https://a.kvp1202.com/20261108/tT7J9riT/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 07
-https://a.kvp1202.com/20261115/QGfUXxmk/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 08
-https://a.kvp1202.com/20261122/jtglnNOh/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261004/luc-dinh-poster.webp" group-title="KKPhim 2026", Lực Đỉnh - Tập Tập 09
-https://a.kvp1202.com/20261129/OCFWZ4k8/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 01
-https://a.kvp1202.com/20261012/KUSnqgoV/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 02
-https://a.kvp1202.com/20261013/beo0H2mb/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 03
-https://a.kvp1202.com/20261018/p0CcfkeJ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 04
-https://a.kvp1202.com/20261027/ilQoqNis/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 05
-https://a.kvp1202.com/20261104/lFvvWIhg/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 06
-https://a.kvp1202.com/20261109/2x82hqGo/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 07
-https://a.kvp1202.com/20261116/0lQxEaTr/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 08
-https://a.kvp1202.com/20261122/f4baaozX/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261013/tokyo-revengers-cuoc-chien-cua-ba-titan-poster.webp" group-title="KKPhim 2026", Tokyo Revengers: Cuộc chiến của ba Titan - Tập Tập 09
-https://a.kvp1202.com/20261129/GXPm9mgm/index.m3u8
