@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261218/rebel-moon-phan-mot-nguoi-con-cua-lua-poster-2.webp" group-title="KKPhim 2023", Rebel Moon – Phần một: Người con của lửa - Tập Full
+https://a.kvp1202.com/20261218/9hmSTkDh/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261218/tan-pha-poster.webp" group-title="KKPhim 2025", Tàn phá - Tập Full
 https://s4.phim1280.tv/20250425/99y5z1Sm/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261218/cau-lac-bo-an-mang-ngay-thu-nam-poster.webp" group-title="KKPhim 2025", Câu lạc bộ án mạng ngày thứ Năm - Tập Full
@@ -827,5 +829,3 @@ https://a.kvp1202.com/20261215/tqBGcpaK/index.m3u8
 https://a.kvp1202.com/20261215/1C83AzHq/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261215/lilo-and-stich-2025-poster.webp" group-title="KKPhim 2025", Lilo và Stitch - Tập Full
 https://a.kvp1202.com/20261215/Gf83reOT/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261215/nightborn-2026-poster-2.webp" group-title="KKPhim 2026", Đứa Con Của Màn Đêm - Tập Full
-https://a.kvp1202.com/20261215/iEr1WMOS/index.m3u8
