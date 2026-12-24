@@ -1,4 +1,36 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 01
+https://a.kvp1202.com/20261109/hLuQhrwK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 02
+https://a.kvp1202.com/20261109/u1Xnn8pl/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 03
+https://a.kvp1202.com/20261109/8xmZ2OSC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 04
+https://a.kvp1202.com/20261109/DNCeQppw/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 05
+https://a.kvp1202.com/20261110/IhsJVowV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 06
+https://a.kvp1202.com/20261111/bPKplzA8/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 07
+https://a.kvp1202.com/20261121/6Fp9Ghib/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 08
+https://a.kvp1202.com/20261121/XTtMJzOL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 09
+https://a.kvp1202.com/20261127/UWhJO9mu/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 10
+https://a.kvp1202.com/20261127/F4J9Spot/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 11
+https://a.kvp1202.com/20261222/BdHLvAAH/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 12
+https://a.kvp1202.com/20261222/GtcudCN0/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 13
+https://a.kvp1202.com/20261222/TENOzZbF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 14
+https://a.kvp1202.com/20261222/gL2qNsKD/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 15
+https://a.kvp1202.com/20261222/wBODaMhH/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 16
+https://a.kvp1202.com/20261222/iFZdJl25/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261224/tai-hien-2026-poster-2.webp" group-title="KKPhim 2006", Tái Hiện - Tập Full
 https://a.kvp1202.com/20261224/C3JFlQWi/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261224/nhung-tham-hoa-phieu-luu-moi-cua-cliff-booth-poster.webp" group-title="KKPhim 2026", Những Thảm Hoạ Phiêu Lưu Mới Của Cliff Booth - Tập Full
@@ -277,74 +309,6 @@ https://a.kvp1202.com/20261222/aNDhSuAG/index.m3u8
 https://a.kvp1202.com/20261223/LqgWQ96F/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261223/con-gai-thich-con-gai-poster.webp" group-title="KKPhim 2026", Con Gái Thích Con Gái - Tập Full
 https://a.kvp1202.com/20261223/hjhyJpzL/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 01
-https://a.kvp1202.com/20261219/YQnY8Nwc/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 02
-https://a.kvp1202.com/20261219/4rvz9z46/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 03
-https://a.kvp1202.com/20261219/9GjngcVj/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 04
-https://a.kvp1202.com/20261219/H6KbvX72/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 05
-https://a.kvp1202.com/20261219/TEm5WjOc/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 06
-https://a.kvp1202.com/20261219/GzWcBDp4/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 07
-https://a.kvp1202.com/20261219/S3PRhpE0/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 08
-https://a.kvp1202.com/20261219/K9FPcsUI/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 09
-https://a.kvp1202.com/20261219/PdhNAUD3/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 10
-https://a.kvp1202.com/20261219/Z98HAI3W/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 11
-https://a.kvp1202.com/20261220/42mSHMyU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 12
-https://a.kvp1202.com/20261221/N8zk8HHA/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 13
-https://a.kvp1202.com/20261221/hcPx1Qec/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 14
-https://a.kvp1202.com/20261221/vqQO24fd/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 15
-https://a.kvp1202.com/20261221/ZKYYQi2X/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 16
-https://a.kvp1202.com/20261221/LxtPbjZf/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 17
-https://a.kvp1202.com/20261222/fff44VAP/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 18
-https://a.kvp1202.com/20261222/o5wEu0JU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 01
-https://a.kvp1202.com/20261109/hLuQhrwK/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 02
-https://a.kvp1202.com/20261109/u1Xnn8pl/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 03
-https://a.kvp1202.com/20261109/8xmZ2OSC/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 04
-https://a.kvp1202.com/20261109/DNCeQppw/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 05
-https://a.kvp1202.com/20261110/IhsJVowV/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 06
-https://a.kvp1202.com/20261111/bPKplzA8/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 07
-https://a.kvp1202.com/20261121/6Fp9Ghib/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 08
-https://a.kvp1202.com/20261121/XTtMJzOL/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 09
-https://a.kvp1202.com/20261127/UWhJO9mu/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 10
-https://a.kvp1202.com/20261127/F4J9Spot/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 11
-https://a.kvp1202.com/20261222/BdHLvAAH/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 12
-https://a.kvp1202.com/20261222/GtcudCN0/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 13
-https://a.kvp1202.com/20261222/TENOzZbF/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 14
-https://a.kvp1202.com/20261222/gL2qNsKD/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 15
-https://a.kvp1202.com/20261222/wBODaMhH/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp" group-title="KKPhim 2026", Ngọc Nữ Báo Thù - Tập Tập 16
-https://a.kvp1202.com/20261222/iFZdJl25/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261222/deadly-friend-poster.webp" group-title="KKPhim 1986", Người bạn nguy hiểm - Tập Full
 https://a.kvp1202.com/20261222/2dFvhzL5/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261222/con-duong-buon-dau-poster.webp" group-title="KKPhim 2026", Con Đường Xanh - Tập Tập 01
@@ -581,3 +545,5 @@ https://a.kvp1202.com/20261221/62tJjzdC/index.m3u8
 https://a.kvp1202.com/20261221/g5ejDPwY/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/rolling-loud-the-movie-poster.webp" group-title="KKPhim 2026", Rolling Loud: The Movie - Tập Full
 https://a.kvp1202.com/20261221/CFH5mgzU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/dark-hollow-poster.webp" group-title="KKPhim 2026", Thung Lũng Tối - Tập Full
+https://a.kvp1202.com/20261221/HVHpb9cC/index.m3u8
