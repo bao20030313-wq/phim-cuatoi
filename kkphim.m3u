@@ -1,124 +1,334 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/patlabor-ezy-file-1-poster.webp" group-title="KKPhim 2026", Patlabor EZY File 1 - Tập Full
-https://a.kvp1226.com/20261228/yhNGJT8z/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/dorothy-2026-poster.webp" group-title="KKPhim 2026", Dorothy - Tập Full
-https://a.kvp1226.com/20261228/5AVhxjcQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/montreal-yeu-dau-poster.webp" group-title="KKPhim 2026", Montreal Yêu Dấu - Tập Full
-https://a.kvp1226.com/20261228/Q3Mpl4E1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/minh-chung-tinh-yeu-poster.webp" group-title="KKPhim 2025", Minh Chứng Tình Yêu - Tập Full
-https://a.kvp1226.com/20261228/XKf10wTV/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 01
-https://a.kvp1226.com/20261213/f7LVNb9P/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 02
-https://a.kvp1226.com/20261213/djMUszuJ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 03
-https://a.kvp1226.com/20261213/1M5h2bCX/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 04
-https://a.kvp1226.com/20261214/P0jdsmpC/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 05
-https://a.kvp1226.com/20261220/8m4ZsOey/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 06
-https://a.kvp1226.com/20261221/h19spiTC/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 07
-https://a.kvp1226.com/20261227/tGLRZ24M/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 08
-https://a.kvp1226.com/20261228/76ptKRyC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/ramayana-khoi-nguon-mot-huyen-thoai-poster-2.webp" group-title="KKPhim 2026", Ramayana: Khởi Nguồn Một Huyền Thoại - Tập Full
+https://a.kvp1226.com/20261228/ROmrY8pj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/knight-rider-2008-poster.webp" group-title="KKPhim 2008", Kỵ sĩ đường trường - Tập Full
+https://a.kvp1226.com/20261228/4EA7DzYA/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-poster-2.webp" group-title="KKPhim 2026", Đấu Trường Sinh Tử: Bình Minh Ngày Chiêu Quân - Tập Full
+https://a.kvp1226.com/20261228/oFOqy9vH/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/sorority-house-massacre-poster.webp" group-title="KKPhim 1986", Sorority House Massacre - Tập Full
+https://a.kvp1226.com/20261228/e6hOuVmB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/sorority-house-massacre-ii-poster.webp" group-title="KKPhim 1990", Sorority House Massacre II - Tập Full
+https://a.kvp1226.com/20261228/6PZPkCQD/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260604-1/fb4dbd69cdf8e98a0af8e19071f1e2c9.jpg" group-title="KKPhim 2026", Kẻ Không Trọn Vẹn - Tập Tập 01
+https://a.kvp1226.com/20261228/OTurxzag/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260604-1/fb4dbd69cdf8e98a0af8e19071f1e2c9.jpg" group-title="KKPhim 2026", Kẻ Không Trọn Vẹn - Tập Tập 02
+https://v7.kkphimplayer261206.com/20260604/7J81iWBb/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260604-1/fb4dbd69cdf8e98a0af8e19071f1e2c9.jpg" group-title="KKPhim 2026", Kẻ Không Trọn Vẹn - Tập Tập 03
+https://v7.kkphimplayer261206.com/20260604/FuycRVKR/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260604-1/fb4dbd69cdf8e98a0af8e19071f1e2c9.jpg" group-title="KKPhim 2026", Kẻ Không Trọn Vẹn - Tập Tập 04
+https://v7.kkphimplayer261206.com/20260604/yXyrwPDB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260604-1/fb4dbd69cdf8e98a0af8e19071f1e2c9.jpg" group-title="KKPhim 2026", Kẻ Không Trọn Vẹn - Tập Tập 05
+https://v7.kkphimplayer261206.com/20260604/RPpXa426/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20260604-1/fb4dbd69cdf8e98a0af8e19071f1e2c9.jpg" group-title="KKPhim 2026", Kẻ Không Trọn Vẹn - Tập Tập 06
+https://v7.kkphimplayer261206.com/20260604/ZAgCDXhp/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 01
+https://a.kvp1226.com/20261228/f26Tpj5D/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 02
+https://a.kvp1226.com/20261228/Xd8KcKa5/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 03
+https://a.kvp1226.com/20261228/FozsR0i2/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 04
+https://a.kvp1226.com/20261228/LVBzUoVU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 05
+https://a.kvp1226.com/20261228/gi97TFpq/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 06
+https://a.kvp1226.com/20261228/hfP14HGK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 07
+https://a.kvp1226.com/20261228/AaCysj8T/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 08
+https://a.kvp1226.com/20261228/N0OTel2l/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 09
+https://a.kvp1226.com/20261228/lEZZ3Mr0/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 10
+https://a.kvp1226.com/20261228/Rq3pFKTE/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 11
+https://a.kvp1226.com/20261228/nlRPA4mC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 12
+https://a.kvp1226.com/20261228/yjocBQxv/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 13
+https://a.kvp1226.com/20261228/Ygrl6yGr/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 14
+https://a.kvp1226.com/20261228/Ok1jjKHC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 15
+https://a.kvp1226.com/20261228/PUnfS0ik/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 16
+https://a.kvp1226.com/20261228/LOp0HujZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 17
+https://a.kvp1226.com/20261228/Agltirl9/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 18
+https://a.kvp1226.com/20261228/Dpt2wYVl/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 19
+https://a.kvp1226.com/20261228/3n5M85HV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 20
+https://a.kvp1226.com/20261228/4vnuMFfZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 21
+https://a.kvp1226.com/20261228/Xex94zCF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 22
+https://a.kvp1226.com/20261228/MjdoajP0/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 23
+https://a.kvp1226.com/20261228/JHUzFXAt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 24
+https://a.kvp1226.com/20261228/o9VEwzDM/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 25
+https://a.kvp1226.com/20261228/YbDn9BZP/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 26
+https://a.kvp1226.com/20261228/l5gmfefV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 27
+https://a.kvp1226.com/20261228/pQd3qDAE/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 28
+https://a.kvp1226.com/20261228/l1WEWHGT/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 29
+https://a.kvp1226.com/20261228/Zsu3xffb/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 30
+https://a.kvp1226.com/20261228/0RXofRoX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 31
+https://a.kvp1226.com/20261228/hHP1BEez/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 32
+https://a.kvp1226.com/20261228/WCapL5zU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 33
+https://a.kvp1226.com/20261228/0C1kpcXF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 34
+https://a.kvp1226.com/20261228/F5eHI7bW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 35
+https://a.kvp1226.com/20261228/gtZs9DmF/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 36
+https://a.kvp1226.com/20261228/tba7vyem/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 37
+https://a.kvp1226.com/20261228/Bdujxu2f/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 38
+https://a.kvp1226.com/20261228/qUnZJ7eB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 39
+https://a.kvp1226.com/20261228/VC7uTM5J/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 40
+https://a.kvp1226.com/20261228/If0ZKO1j/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 01
 https://a.kvp1226.com/20261228/hGPi24Kf/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 02
 https://a.kvp1226.com/20261228/IfNoCv23/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 03
-https://a.kvp1226.com/20261228/zdJbhI7J/index.m3u8
+https://a.kvp1226.com/20261228/VBAjPAna/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 04
-https://a.kvp1226.com/20261228/frOhuGAZ/index.m3u8
+https://a.kvp1226.com/20261228/nfKhydFd/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 05
 https://a.kvp1226.com/20261228/ZTLc8eCg/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 06
-https://a.kvp1226.com/20261228/nlAmwEEC/index.m3u8
+https://a.kvp1226.com/20261228/D6jRkKe0/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 07
 https://a.kvp1226.com/20261227/A71sUTVG/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp" group-title="KKPhim 2026", Năng khiếu - Tập Tập 08
 https://a.kvp1226.com/20261228/Hw0quunU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 01
-https://a.kvp1226.com/20261214/BES6XohK/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 02
-https://a.kvp1226.com/20261228/p7JdHUO7/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 03
-https://a.kvp1226.com/20261228/a4sjvaBy/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 04
-https://a.kvp1226.com/20261214/VG22O3wf/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 05
-https://a.kvp1226.com/20261214/PbUmo1wo/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 06
-https://a.kvp1226.com/20261214/QDpdZ29L/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 07
-https://a.kvp1226.com/20261214/gv8czK81/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 08
-https://a.kvp1226.com/20261214/YLPo9NxH/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 09
-https://a.kvp1226.com/20261214/DHGaK2KY/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 10
-https://a.kvp1226.com/20261214/DqoeAax1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 11
-https://a.kvp1226.com/20261214/o5AeDVOu/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 12
-https://a.kvp1226.com/20261214/dMRHdtk6/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 13
-https://a.kvp1226.com/20261214/TMx8apVc/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 14
-https://a.kvp1226.com/20261214/pQlFrbWG/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 15
-https://a.kvp1226.com/20261214/VDqbT91g/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 16
-https://a.kvp1226.com/20261214/fjsFmn4S/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 17
-https://a.kvp1226.com/20261214/e33v3yYS/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 18
-https://a.kvp1226.com/20261214/Fe54avNT/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 19
-https://a.kvp1226.com/20261214/xUBlzmcT/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 20
-https://a.kvp1226.com/20261214/Cd9X6ga3/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 21
-https://a.kvp1226.com/20261214/vKPhfyEs/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 22
-https://a.kvp1226.com/20261214/obaSlr8z/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 23
-https://a.kvp1226.com/20261214/3Gvl10b4/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 24
-https://a.kvp1226.com/20261214/qTyL0lwO/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 25
-https://a.kvp1226.com/20261214/Ck89aepM/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 26
-https://a.kvp1226.com/20261214/iy5UXofs/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 27
-https://a.kvp1226.com/20261214/h6VtE1TD/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 28
-https://a.kvp1226.com/20261214/KNUBMMFg/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 29
-https://a.kvp1226.com/20261215/NrZCpm2W/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 30
-https://a.kvp1226.com/20261216/MNGSQm3Z/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 31
-https://a.kvp1226.com/20261216/gRNnfjpQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 32
-https://a.kvp1226.com/20261217/IqRGnNij/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 33
-https://a.kvp1226.com/20261217/uXgbtXaE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 34
-https://a.kvp1226.com/20261218/JRXvfMLT/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 35
-https://a.kvp1226.com/20261219/9Qmh6IGU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 36
-https://a.kvp1226.com/20261219/L4RBye25/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 37
-https://a.kvp1226.com/20261219/C3tdyx6Q/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 38
-https://a.kvp1226.com/20261228/kCzbsK6z/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 39
-https://a.kvp1226.com/20261219/41F2IM9j/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/the-melody-of-love-poster.webp" group-title="KKPhim 2026", Cổ Nhạc Phong Hoa Lục - Tập Tập 40
-https://a.kvp1226.com/20261219/LwkRDl88/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 01
+https://s6.kkphimplayer6.com/20251015/dKzMSwRh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 02
+https://s6.kkphimplayer6.com/20251015/DQ8fhoMA/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 03
+https://s6.kkphimplayer6.com/20251015/SJbr3GOM/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 04
+https://s6.kkphimplayer6.com/20251015/8kvw2sC5/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 05
+https://s6.kkphimplayer6.com/20251015/plyA80ZH/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 06
+https://a.kvp1226.com/20261228/rkYZ2JfE/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 07
+https://a.kvp1226.com/20261228/dqYRLiVE/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 08
+https://a.kvp1226.com/20261228/6geDRujt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 09
+https://a.kvp1226.com/20261228/lbAQuSka/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 10
+https://a.kvp1226.com/20261228/Vc94qNHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 11
+https://a.kvp1226.com/20261228/awk5YVAY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 12
+https://a.kvp1226.com/20261228/Xb1AvepS/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 13
+https://a.kvp1226.com/20261228/M2iCzfCW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 14
+https://a.kvp1226.com/20261228/ySeSuYln/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20251015-1/7e629e19f2c45548bf8d2d163ef85440.jpg" group-title="KKPhim 2023", Family Guy (Phần 22) - Tập Tập 15
+https://a.kvp1226.com/20261228/f6dfT9V7/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 01
+https://a.kvp1226.com/20261117/Z6yjV9Lu/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 02
+https://a.kvp1226.com/20261117/C36GKcW4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 03
+https://a.kvp1226.com/20261117/B0SKAdoi/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 04
+https://a.kvp1226.com/20261117/iW5VVnSL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 05
+https://a.kvp1226.com/20261117/n39Rt0Ed/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 06
+https://a.kvp1226.com/20261117/ptAp8CR4/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 07
+https://a.kvp1226.com/20261117/9KhVmqJk/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 08
+https://a.kvp1226.com/20261117/IsP9nAYs/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 09
+https://a.kvp1226.com/20261118/Fwm0vdRe/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 10
+https://a.kvp1226.com/20261118/mYsYOEuG/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 11
+https://a.kvp1226.com/20261119/rvdDPwwI/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 12
+https://a.kvp1226.com/20261120/p0PduK90/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 13
+https://a.kvp1226.com/20261120/QNUYNILK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 14
+https://a.kvp1226.com/20261121/40jjXyI2/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 15
+https://a.kvp1226.com/20261121/hd3VwJzO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 16
+https://a.kvp1226.com/20261121/RIhqoQ4h/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 17
+https://a.kvp1226.com/20261122/n1yXsnZu/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 18
+https://a.kvp1226.com/20261123/wlg647gb/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 19
+https://a.kvp1226.com/20261124/7601gsH5/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 20
+https://a.kvp1226.com/20261125/mGkMuNsK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 21
+https://a.kvp1226.com/20261126/Y9cDH3yO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 22
+https://a.kvp1226.com/20261127/6Qmal2mL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 23
+https://a.kvp1226.com/20261128/yLIbTrFc/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 24
+https://a.kvp1226.com/20261129/2CGtvdcd/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 25
+https://a.kvp1226.com/20261228/xwbvFH6l/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 26
+https://a.kvp1226.com/20261228/YNBfu2or/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 27
+https://a.kvp1226.com/20261228/VbFL3CbW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 28
+https://a.kvp1226.com/20261228/DfCvRa1G/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 29
+https://a.kvp1226.com/20261228/LqxTCr5V/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp" group-title="KKPhim 2026", Thập Vạn Cuồng Hoa Nhập Mộng Lai - Tập Tập 30
+https://a.kvp1226.com/20261228/gUmHel13/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 01
+https://a.kvp1226.com/20261228/bcIFgf8O/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 02
+https://a.kvp1226.com/20261228/RERAYWHf/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 03
+https://a.kvp1226.com/20261228/GeNQDbhO/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 04
+https://a.kvp1226.com/20261228/hcbmpkdh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 05
+https://a.kvp1226.com/20261228/OjqA8IdL/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 06
+https://a.kvp1226.com/20261228/llYAcWEV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 07
+https://a.kvp1226.com/20261228/aekuKSWh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 08
+https://a.kvp1226.com/20261228/w0QsAEnV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 09
+https://a.kvp1226.com/20261228/iQ7dCfhY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 10
+https://a.kvp1226.com/20261228/LJ90Tnji/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 11
+https://a.kvp1226.com/20261228/iK4PcdUg/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 12
+https://a.kvp1226.com/20261228/LUO1wDAR/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 13
+https://a.kvp1226.com/20261228/6VkyrRfh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 14
+https://a.kvp1226.com/20261228/fQB96boC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 15
+https://a.kvp1226.com/20261228/HfjbJKRr/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 16
+https://a.kvp1226.com/20261228/EJlRdKTr/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 17
+https://a.kvp1226.com/20261228/8RVcYnKZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 18
+https://a.kvp1226.com/20261228/KW5BGSMw/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 19
+https://a.kvp1226.com/20261228/5SA9aLit/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 20
+https://a.kvp1226.com/20261228/jHgMYNMm/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 21
+https://a.kvp1226.com/20261228/cvKFxWaY/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 22
+https://a.kvp1226.com/20261228/lEc1O4jC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 23
+https://a.kvp1226.com/20261228/eeBdXbco/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261216/van-so-lenh-2026-poster-2.webp" group-title="KKPhim 2026", Vân Sơ Lệnh - Tập Tập 24
+https://a.kvp1226.com/20261228/s9GaGvGf/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 01
+https://s5.phim1280.tv/20241125/rE4qOI7W/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 02
+https://s5.phim1280.tv/20241125/ptSyluwW/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 03
+https://s5.phim1280.tv/20241125/fe0DyeDa/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 04
+https://s5.phim1280.tv/20241125/dZTQzr2W/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 05
+https://s5.phim1280.tv/20241125/Telup2iG/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 06
+https://s5.phim1280.tv/20241125/ysgloSRZ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 07
+https://s5.phim1280.tv/20241125/UGcGJ1sD/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 08
+https://s5.phim1280.tv/20241125/baNU2ymG/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 09
+https://s5.phim1280.tv/20241125/S4GTyFtc/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 10
+https://s5.phim1280.tv/20241125/zTiv1xb0/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 11
+https://s5.phim1280.tv/20241125/KulaiOsK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 12
+https://s5.phim1280.tv/20241125/2j75q0At/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 13
+https://s5.phim1280.tv/20241125/BXDdXHsi/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 14
+https://s5.phim1280.tv/20241125/zDRZyqDS/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 15
+https://s5.phim1280.tv/20241125/rwpAs6mE/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 16
+https://s5.phim1280.tv/20241125/ORBr5VLa/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 17
+https://s5.phim1280.tv/20241125/hU0nijiU/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 18
+https://s5.phim1280.tv/20241125/nrI6fZz1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 19
+https://s5.phim1280.tv/20241125/rpH4NzXp/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 20
+https://s5.phim1280.tv/20241125/hrCheuHw/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 21
+https://s5.phim1280.tv/20241125/mgx23uwt/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 22
+https://s5.phim1280.tv/20241125/HNlYwx9Q/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 23
+https://s5.phim1280.tv/20241125/VLL3gQhx/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 24
+https://s5.phim1280.tv/20241125/S29RqqCd/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 25
+https://s5.phim1280.tv/20241125/Z3NicfKx/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 01
+https://a.kvp1226.com/20261007/siwKYyfh/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 02
+https://a.kvp1226.com/20261013/l6pgapc7/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 03
+https://a.kvp1226.com/20261020/XB3BOhmi/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 04
+https://a.kvp1226.com/20261027/GDtfsXRf/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 05
+https://a.kvp1226.com/20261105/vAKM4FQK/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 06
+https://a.kvp1226.com/20261111/ZC1ro5zb/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 07
+https://a.kvp1226.com/20261118/Iw2GUmn3/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 08
+https://a.kvp1226.com/20261125/YHcrtMCA/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 09
+https://a.kvp1226.com/20261216/YSSa15wo/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 10
+https://a.kvp1226.com/20261216/SirfFBGI/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 11
+https://a.kvp1226.com/20261216/MBgS2wZI/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 12
+https://a.kvp1226.com/20261228/PyN0o0E9/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240822-1/58a4a1135f235b376641c5171d410b04.jpg" group-title="KKPhim 2022", Đấu Phá Thương Khung (Phần 5) - Tập Tập 01
 https://s5.phim1280.tv/20250305/qJHgdg88/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240822-1/58a4a1135f235b376641c5171d410b04.jpg" group-title="KKPhim 2022", Đấu Phá Thương Khung (Phần 5) - Tập Tập 02
@@ -561,80 +771,50 @@ https://a.kvp1226.com/20261103/5FsndpgF/index.m3u8
 https://a.kvp1226.com/20261108/p2yPPodh/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20240822-1/58a4a1135f235b376641c5171d410b04.jpg" group-title="KKPhim 2022", Đấu Phá Thương Khung (Phần 5) - Tập Tập 219
 https://a.kvp1226.com/20261227/HcIRHckm/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 01
-https://s5.phim1280.tv/20241125/rE4qOI7W/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 02
-https://s5.phim1280.tv/20241125/ptSyluwW/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 03
-https://s5.phim1280.tv/20241125/fe0DyeDa/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 04
-https://s5.phim1280.tv/20241125/dZTQzr2W/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 05
-https://s5.phim1280.tv/20241125/Telup2iG/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 06
-https://s5.phim1280.tv/20241125/ysgloSRZ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 07
-https://s5.phim1280.tv/20241125/UGcGJ1sD/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 08
-https://s5.phim1280.tv/20241125/baNU2ymG/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 09
-https://s5.phim1280.tv/20241125/S4GTyFtc/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 10
-https://s5.phim1280.tv/20241125/zTiv1xb0/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 11
-https://s5.phim1280.tv/20241125/KulaiOsK/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 12
-https://s5.phim1280.tv/20241125/2j75q0At/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 13
-https://s5.phim1280.tv/20241125/BXDdXHsi/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 14
-https://s5.phim1280.tv/20241125/zDRZyqDS/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 15
-https://s5.phim1280.tv/20241125/rwpAs6mE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 16
-https://s5.phim1280.tv/20241125/ORBr5VLa/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 17
-https://s5.phim1280.tv/20241125/hU0nijiU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 18
-https://s5.phim1280.tv/20241125/nrI6fZz1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 19
-https://s5.phim1280.tv/20241125/rpH4NzXp/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 20
-https://s5.phim1280.tv/20241125/hrCheuHw/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 21
-https://s5.phim1280.tv/20241125/mgx23uwt/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 22
-https://s5.phim1280.tv/20241125/HNlYwx9Q/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 23
-https://s5.phim1280.tv/20241125/VLL3gQhx/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 24
-https://s5.phim1280.tv/20241125/S29RqqCd/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/upload/vod/20241125-1/f608be8432714f44cb5b8232f0d0896b.jpg" group-title="KKPhim 2015", Vua Bóng Chuyền Haikyuu (Phần 2) - Tập Tập 25
-https://s5.phim1280.tv/20241125/Z3NicfKx/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 01
-https://a.kvp1226.com/20261007/siwKYyfh/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 02
-https://a.kvp1226.com/20261013/l6pgapc7/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 03
-https://a.kvp1226.com/20261020/XB3BOhmi/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 04
-https://a.kvp1226.com/20261027/GDtfsXRf/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 05
-https://a.kvp1226.com/20261105/vAKM4FQK/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 06
-https://a.kvp1226.com/20261111/ZC1ro5zb/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 07
-https://a.kvp1226.com/20261118/Iw2GUmn3/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 08
-https://a.kvp1226.com/20261125/YHcrtMCA/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 09
-https://a.kvp1226.com/20261216/YSSa15wo/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 10
-https://a.kvp1226.com/20261216/SirfFBGI/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 11
-https://a.kvp1226.com/20261216/MBgS2wZI/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp" group-title="KKPhim 2026", Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai - Tập Tập 12
-https://a.kvp1226.com/20261228/PyN0o0E9/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 01
+https://a.kvp1226.com/20261228/b3NeDDUj/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 02
+https://a.kvp1226.com/20261228/PTfCGTjC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 03
+https://a.kvp1226.com/20261228/0Fc2xFXV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 04
+https://a.kvp1226.com/20261228/6B6K6WJs/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 05
+https://a.kvp1226.com/20261228/FZkRD5Pl/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 06
+https://a.kvp1226.com/20261228/ZJnz8kHy/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 07
+https://a.kvp1226.com/20261228/o3T4LMas/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 08
+https://a.kvp1226.com/20261228/GaLAKbSX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 09
+https://a.kvp1226.com/20261228/WRf7g5IB/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/rung-lon-poster.webp" group-title="KKPhim 2018", Rừng Lớn - Tập Tập 10
+https://a.kvp1226.com/20261228/WRlhULEa/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/patlabor-ezy-file-1-poster.webp" group-title="KKPhim 2026", Patlabor EZY File 1 - Tập Full
+https://a.kvp1226.com/20261228/yhNGJT8z/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/dorothy-2026-poster.webp" group-title="KKPhim 2026", Dorothy - Tập Full
+https://a.kvp1226.com/20261228/5AVhxjcQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/montreal-yeu-dau-poster.webp" group-title="KKPhim 2026", Montreal Yêu Dấu - Tập Full
+https://a.kvp1226.com/20261228/Q3Mpl4E1/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261228/minh-chung-tinh-yeu-poster.webp" group-title="KKPhim 2025", Minh Chứng Tình Yêu - Tập Full
+https://a.kvp1226.com/20261228/XKf10wTV/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 01
+https://a.kvp1226.com/20261213/f7LVNb9P/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 02
+https://a.kvp1226.com/20261213/djMUszuJ/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 03
+https://a.kvp1226.com/20261213/1M5h2bCX/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 04
+https://a.kvp1226.com/20261214/P0jdsmpC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 05
+https://a.kvp1226.com/20261220/8m4ZsOey/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 06
+https://a.kvp1226.com/20261221/h19spiTC/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 07
+https://a.kvp1226.com/20261227/tGLRZ24M/index.m3u8
+#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261213/vien-ngoc-cua-than-poster-2.webp" group-title="KKPhim 2026", Viên Ngọc Của Thần - Tập Tập 08
+https://a.kvp1226.com/20261228/76ptKRyC/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260907/hiep-si-mat-na-my-th-poster.webp" group-title="KKPhim 2026", Hiệp Sĩ Mặt Nạ MY-TH: Huyền Thoại 12 Con Giáp - Tập Tập 01
 https://v7.kkphimplayer261206.com/20260906/b6OTh9Cb/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20260907/hiep-si-mat-na-my-th-poster.webp" group-title="KKPhim 2026", Hiệp Sĩ Mặt Nạ MY-TH: Huyền Thoại 12 Con Giáp - Tập Tập 02
@@ -713,60 +893,6 @@ https://a.kvp1226.com/20261227/o29Oq1Ku/index.m3u8
 https://a.kvp1226.com/20261227/rptlV0e6/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261227/bo-bo-kinh-tam-ban-thai-poster.webp" group-title="KKPhim 2026", Bộ Bộ Kinh Tâm (Bản Thái) - Tập Tập 15
 https://a.kvp1226.com/20261227/xz4vBZtL/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 01
-https://a.kvp1226.com/20261219/YQnY8Nwc/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 02
-https://a.kvp1226.com/20261219/4rvz9z46/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 03
-https://a.kvp1226.com/20261219/9GjngcVj/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 04
-https://a.kvp1226.com/20261219/H6KbvX72/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 05
-https://a.kvp1226.com/20261219/TEm5WjOc/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 06
-https://a.kvp1226.com/20261219/GzWcBDp4/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 07
-https://a.kvp1226.com/20261219/S3PRhpE0/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 08
-https://a.kvp1226.com/20261225/AqFN3S1c/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 09
-https://a.kvp1226.com/20261225/LOtq6vcE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 10
-https://a.kvp1226.com/20261225/GKL2nO48/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 11
-https://a.kvp1226.com/20261220/42mSHMyU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 12
-https://a.kvp1226.com/20261221/N8zk8HHA/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 13
-https://a.kvp1226.com/20261221/hcPx1Qec/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 14
-https://a.kvp1226.com/20261225/GtQNpZYg/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 15
-https://a.kvp1226.com/20261225/TMQj29rR/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 16
-https://a.kvp1226.com/20261225/KgE14pcq/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 17
-https://a.kvp1226.com/20261225/rXUbWxqB/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 18
-https://a.kvp1226.com/20261225/LKA7eZM3/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 19
-https://a.kvp1226.com/20261225/q7YH5Ca1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 20
-https://a.kvp1226.com/20261225/qT0OyIbn/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 21
-https://a.kvp1226.com/20261225/KdvrmkkX/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 22
-https://a.kvp1226.com/20261225/FW2qK9LR/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 23
-https://a.kvp1226.com/20261225/whVa7voU/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 24
-https://a.kvp1226.com/20261226/BoBMhse8/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 25
-https://a.kvp1226.com/20261226/96ianAvw/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 26
-https://a.kvp1226.com/20261227/kCLUyzlW/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp" group-title="KKPhim 2026", Tân Liêu Trai - Tập Tập 27
-https://a.kvp1226.com/20261227/2HhRAh4A/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261227/kamen-rider-zeztz-farewell-mission-poster.webp" group-title="KKPhim 2026", Kamen Rider ZEZTZ: Nhiệm Vụ Từ Biệt - Tập Full
 https://a.kvp1226.com/20261227/TzFzt44O/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261227/family-guy-phan-25-poster.webp" group-title="KKPhim 2026", Family Guy (Phần 25) - Tập Tập 01 (Special - Happy Hell-o-ween)
@@ -1377,29 +1503,3 @@ https://a.kvp1226.com/20261225/3M4G4Jei/index.m3u8
 https://a.kvp1226.com/20261225/FsanE8QB/index.m3u8
 #EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/charlie-harper-poster.webp" group-title="KKPhim 2026", Charlie Harper - Tập Full
 https://a.kvp1226.com/20261225/Y9ZLfIsV/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/the-last-whale-singer-poster.webp" group-title="KKPhim 2026", Cá Voi Nhỏ Chu Du Đại Dương - Tập Full
-https://a.kvp1226.com/20261225/JQbdrHiE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/kusunoki-no-bannin-poster.webp" group-title="KKPhim 2026", Người Giữ Cây Long Não - Tập Full
-https://a.kvp1226.com/20261225/CDq3uYzi/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/concessions-poster.webp" group-title="KKPhim 2026", Concessions - Tập Full
-https://a.kvp1226.com/20261225/kC8502oj/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ce/Crisis_on_Infinite_Earths_%28Arrowverse%29_first_poster.jpeg" group-title="KKPhim 2019", Khủng Hoảng Trên Vô Cực Địa Cầu - Tập Tập 01: Phần 1 - Supergirl
-https://a.kvp1226.com/20261225/m8UMsEaz/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ce/Crisis_on_Infinite_Earths_%28Arrowverse%29_first_poster.jpeg" group-title="KKPhim 2019", Khủng Hoảng Trên Vô Cực Địa Cầu - Tập Tập 02: Phần 2 - Batwoman
-https://a.kvp1226.com/20261225/L25BmAf0/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ce/Crisis_on_Infinite_Earths_%28Arrowverse%29_first_poster.jpeg" group-title="KKPhim 2019", Khủng Hoảng Trên Vô Cực Địa Cầu - Tập Tập 03: Phần 3 - The Flash
-https://a.kvp1226.com/20261225/lHqC35ic/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ce/Crisis_on_Infinite_Earths_%28Arrowverse%29_first_poster.jpeg" group-title="KKPhim 2019", Khủng Hoảng Trên Vô Cực Địa Cầu - Tập Tập 04: Phần 4 - Arrow
-https://a.kvp1226.com/20261225/FVDbKGnt/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ce/Crisis_on_Infinite_Earths_%28Arrowverse%29_first_poster.jpeg" group-title="KKPhim 2019", Khủng Hoảng Trên Vô Cực Địa Cầu - Tập Tập 05: Phần 5 - Legends of Tomorrow
-https://a.kvp1226.com/20261225/s3t0aMGZ/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/hunt-the-wicked-poster.webp" group-title="KKPhim 2026", Truy Lùng Tội Ác - Tập Full
-https://a.kvp1226.com/20261225/aMDcUzu4/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/a-normal-family-poster.webp" group-title="KKPhim 2026", Đơn Giản Tôi Là Mafia - Tập Full
-https://a.kvp1226.com/20261225/1Adb4mUl/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/handsome-guys-poster.webp" group-title="KKPhim 2026", Đẹp Trai Thấy Sai Sai - Tập Full
-https://a.kvp1226.com/20261225/eixxioX1/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/ok-madam-2-bon-voyage-poster.webp" group-title="KKPhim 2026", OK! Phu nhân: Thượng lộ bình an - Tập Full
-https://a.kvp1226.com/20261225/34rYGUPE/index.m3u8
-#EXTINF:-1 tvg-logo="https://phimimg.com/uploads/movies/20261225/nickels-poster.webp" group-title="KKPhim 2026", Nickels - Tập Full
-https://a.kvp1226.com/20261225/0Ys6PUz8/index.m3u8
